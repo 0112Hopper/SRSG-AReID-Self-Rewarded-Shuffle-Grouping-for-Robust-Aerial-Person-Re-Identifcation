@@ -1,4 +1,3 @@
 # SRSG-AReID-Self-Rewarded-Shuffle-Grouping-for-Robust-Aerial-Person-Re-Identifcation
-
-https://github.com/user-attachments/assets/0bda4b1b-402d-43b7-84f5-5218164d6c59
+https://github.com/user-attachments/assets/6e7f6138-b195-4550-b62c-ed09866e4c1c
 
